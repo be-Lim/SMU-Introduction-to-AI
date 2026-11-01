@@ -57,6 +57,32 @@ print(f"FP(False Positive) = {FP}")
 print("--> 실제 음성을 양성으로 잘못 판단")
 print("--> 불필요한 검사나 처치 등 '비용' 발생 가능")
 
+
+
+
+= RESTART: C:\Users\dongp\OneDrive\Desktop\2026-2\6. 인공지능개론\실습\9주차\202210796_임동현.py
+============ 혼동행렬 =============
+               실제 +        실제 -
+예측 +          450            50
+예측 -           50           450
+
+============ 성능평가 =============
+정확도 Accuracy     : 90.00%
+민감도 Sensitivity  : 90.00%
+특이도 Specificity  : 90.00%
+정밀도 Precision    : 90.00%
+음성예측도 NPV      : 90.00%
+F1-score            : 90.00%
+오분류율 Error Rate : 10.00%
+
+============ 오류해석 =============
+FP(False Positive) = 50
+--> 실제 음성을 양성으로 잘못 판단
+--> 불필요한 검사나 처치 등 '비용' 발생 가능
+
+FN(False Negative) = 50
+--> 실제 양성을 음성으로 잘못 판단
+--> 질병이나 이상을 놓치는 '위험' 발생 가능
 print()
 
 print(f"FN(False Negative) = {FN}")
