@@ -10,10 +10,15 @@
 
 | 파일 | 주요 내용 |
 | --- | --- |
-| [iris_perceptron.py](iris_perceptron.py) | 붓꽃 50개로 퍼셉트론 학습, 에폭별 오분류와 예측 출력 |
-| 퍼셉트론 계산 실습·과제 Excel · Drive | 가중합과 결정 경계 확인, 편향 변경에 따른 정답 수 비교 |
-| `iris_linear_decision_boundary.html`, `linear_classifier_f_of_x_explorer.html` · Drive | 기울기·절편과 가중합에 따른 결정 경계 탐색 |
-| `logistic_and_ex_1.m`, `logistic_and_ex_2.m` · Drive | 시그모이드로 AND 문제를 학습하고 갱신식 비교 |
+| [iris_perceptron.py](iris_perceptron.py) | 붓꽃 50개로 학습하고 에폭별 오분류와 예측 출력 |
+| [iris_perceptron.py (Drive 원본)](drive-original/iris_perceptron.py) | Drive의 퍼셉트론 참고 코드 |
+| [logistic_and_ex_1.m](logistic_and_ex_1.m) | 시그모이드를 적용한 AND 문제 첫 번째 예제 |
+| [logistic_and_ex_2.m](logistic_and_ex_2.m) | 시그모이드를 적용한 AND 문제 두 번째 예제 |
+| [퍼셉트론 핵심 정리와 계산 실습.xlsx](%ED%8D%BC%EC%85%89%ED%8A%B8%EB%A1%A0%20%ED%95%B5%EC%8B%AC%20%EC%A0%95%EB%A6%AC%EC%99%80%20%EA%B3%84%EC%82%B0%20%EC%8B%A4%EC%8A%B5.xlsx) | 퍼셉트론 핵심 개념과 계산 연습 |
+| [202210796_퍼셉트론과제.xlsx](202210796_%ED%8D%BC%EC%85%89%ED%8A%B8%EB%A1%A0%EA%B3%BC%EC%A0%9C.xlsx) | Iris 50개 과제의 계산과 분류 결과 |
+| [iris_linear_decision_boundary.html](iris_linear_decision_boundary.html) | Iris의 선형 결정 경계 시각화 |
+| [linear_classifier_f_of_x_explorer.html](linear_classifier_f_of_x_explorer.html) | 가중치·편향에 따른 가중합 탐색 |
+| [퍼셉트론_파이썬구현_202210796.txt](%ED%8D%BC%EC%85%89%ED%8A%B8%EB%A1%A0_%ED%8C%8C%EC%9D%B4%EC%8D%AC%EA%B5%AC%ED%98%84_202210796.txt) | 퍼셉트론 과제의 GitHub 제출 링크 |
 
 ## 2. 데이터
 

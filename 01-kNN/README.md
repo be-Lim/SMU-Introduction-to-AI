@@ -11,10 +11,11 @@ Iris 데이터를 시각화하고, MATLAB 내장 함수와 직접 구현을 통�
 | 파일 | 주요 내용 |
 | --- | --- |
 | [ex1_dataload_visualization.m](ex1_dataload_visualization.m) | 데이터 불러오기, 시각화, 학습·평가 데이터 분리 |
-| [ex2_knn_using_matlab.m](ex2_knn_using_matlab.m) | `fitcknn`, `predict`를 이용한 분류 |
+| [ex2_knn_using_matlab.m](ex2_knn_using_matlab.m) | MATLAB 내장 함수로 kNN 분류 |
 | [ex3_knn_my_style.m](ex3_knn_my_style.m) | 거리 계산·정렬·다수결로 kNN 직접 구현 |
 | [ex4_knn_generalization.m](ex4_knn_generalization.m) | 4개 특징과 3개 클래스로 확장 |
 | [ex5_knn_space.m](ex5_knn_space.m) | 격자점 예측을 통한 분류 영역 시각화 |
+| [HW3_KNN실습_202210796.txt](HW3_KNN%EC%8B%A4%EC%8A%B5_202210796.txt) | kNN 과제의 GitHub 제출 링크 |
 
 ## 2. 데이터
 

@@ -10,9 +10,11 @@
 
 | 파일 | 주요 내용 |
 | --- | --- |
-| [covariance.py](covariance.py) | 공분산 두 예제를 직접 계산하고 NumPy로 검산 |
-| `데이터 분석.xlsx` · Drive | 첫 공분산 실습의 입력과 편차 계산 |
-| `pca_ex.m`, `pca_ex1.m` · Drive | 네 특징과 PC1·PC2를 이용한 랜덤 포레스트 분류 |
+| [covariance.py](covariance.py) | 공분산 두 예제와 NumPy 검산 |
+| [데이터 분석.xlsx](%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%B6%84%EC%84%9D.xlsx) | 첫 공분산 예제의 데이터와 편차 계산 |
+| [pca_ex.m](pca_ex.m) | 네 특징과 두 주성분을 이용한 분류 예제 |
+| [pca_ex1.m](pca_ex1.m) | 공통 평가 샘플에서 PCA 적용 전후 비교 |
+| [11주차과제_202210796.txt](11%EC%A3%BC%EC%B0%A8%EA%B3%BC%EC%A0%9C_202210796.txt) | 공분산 과제의 GitHub 제출 링크 |
 
 ## 2. 데이터
 

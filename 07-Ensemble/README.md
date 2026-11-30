@@ -8,10 +8,10 @@
 
 ## 1. 실습 내용
 
-| 파일 · Drive | 주요 내용 |
+| 파일 | 주요 내용 |
 | --- | --- |
-| `random_forest_ex.m` | `TreeBagger`와 `fitctree`를 같은 평가 표본에 적용 |
-| `adaboost_ex.m` | `fitcensemble`의 `AdaBoostM1`으로 소득 범주를 분류 |
+| [random_forest_ex.m](random_forest_ex.m) | Iris 랜덤 포레스트와 단일 트리 비교 |
+| [adaboost_ex.m](adaboost_ex.m) | AdaBoostM1으로 소득 범주 분류 |
 
 ## 2. 데이터
 
@@ -32,7 +32,7 @@
 
 ## 5. 실행 및 결과 확인
 
-Drive의 `실습/10주차`에서 MATLAB 스크립트를 실행합니다. 랜덤 포레스트의 트리 한 그루를 시각화하고, 전체 포레스트와 별도로 학습한 단일 트리의 혼동행렬을 비교합니다.
+이 폴더의 파일을 내려받아 MATLAB 스크립트를 실행합니다. 랜덤 포레스트의 트리 한 그루를 시각화하고, 전체 포레스트와 별도로 학습한 단일 트리의 혼동행렬을 비교합니다.
 
 ## 6. 학습 포인트
 

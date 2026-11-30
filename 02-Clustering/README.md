@@ -8,12 +8,14 @@
 
 ## 1. 실습 내용
 
-| 파일 · Drive | 주요 내용 |
+| 파일 | 주요 내용 |
 | --- | --- |
-| `ex1_HierarchicalClustering.m` | `pdist`, `linkage`, `dendrogram`, `cluster`로 거리부터 군집 배정까지 계산 |
-| `ex2_nonHierarchicalClustering_kmeans.m` | Iris에서 k-means를 직접 구현하고 MATLAB `kmeans`와 비교 |
-| `ex3_kmeans_space.m` | 초기 중심을 지정하고 격자점을 배정해 군집 영역 시각화 |
-| `my_kmeans` 과제 | 실행 스크립트와 직접 구현 함수를 묶어 최종 배정과 중심 좌표 비교 |
+| [ex1_HierarchicalClustering.m](ex1_HierarchicalClustering.m) | 계층적 군집과 덴드로그램 |
+| [ex2_nonHierarchicalClustering_kmeans.m](ex2_nonHierarchicalClustering_kmeans.m) | 직접 구현한 k-means와 MATLAB 내장 함수 비교 |
+| [ex3_kmeans_space.m](ex3_kmeans_space.m) | 격자점 분류로 k-means 군집 영역 시각화 |
+| [ex_hw_1_202210796.m](ex_hw_1_202210796.m) | k-means 과제 실행 스크립트 |
+| [my_kmeans_202210796.m](my_kmeans_202210796.m) | 직접 구현한 k-means 함수 |
+| [202210796.zip](202210796.zip) | k-means 과제의 제출용 압축 파일 |
 
 ## 2. 데이터
 
@@ -34,7 +36,7 @@ Iris의 꽃받침 길이·너비, 꽃잎 길이·너비를 사용합니다. 과�
 
 ## 5. 실행 및 결과 확인
 
-Drive의 `실습/4주차`에서 MATLAB 스크립트를 실행합니다. 함수 과제는 실행 스크립트와 `my_kmeans` 함수를 같은 폴더에 둡니다. 내장 함수와 직접 구현을 비교할 때는 초기 중심을 맞춥니다.
+이 폴더의 파일을 내려받아 MATLAB 스크립트를 실행합니다. 함수 과제는 실행 스크립트와 `my_kmeans` 함수를 같은 폴더에 둡니다. 내장 함수와 직접 구현을 비교할 때는 초기 중심을 맞춥니다.
 
 ## 6. 학습 포인트
 

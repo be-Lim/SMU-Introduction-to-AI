@@ -8,13 +8,18 @@ Auto MPG 데이터의 상관계수를 계산하고 최소제곱법과 단계적 
 
 ## 1. 실습 내용
 
-| 파일 · Drive | 주요 내용 |
+| 파일 | 주요 내용 |
 | --- | --- |
-| `correlation_ex.m` | 연비와 각 설명변수의 산점도·상관계수 |
-| `regression_ex1.m`, `regression_ex2.m` | 단순회귀와 다중회귀의 계수 계산 |
-| `regression_ex3.m`, `regression_ex4.m` | 마력 제한 다중회귀와 단계적 선택법 예제 |
-| `hw_ex.m`, `HW_regression_학번.m` | 마력 조건을 다르게 적용한 단계적 선택법 |
-| `coding.m`, `coding2.m` | 로그식 시각화와 부호 변화 위치를 찾는 연습 |
+| [correlation_ex.m](correlation_ex.m) | 연비와 설명변수의 산점도·상관계수 |
+| [regression_ex1.m](regression_ex1.m) | 무게와 연비의 단순회귀 |
+| [regression_ex2.m](regression_ex2.m) | 네 설명변수를 사용하는 다중회귀 |
+| [regression_ex3.m](regression_ex3.m) | 마력 제한을 적용한 다중회귀 |
+| [regression_ex4.m](regression_ex4.m) | 단계적 선택법 예제 |
+| [hw_ex.m](hw_ex.m) | 마력 60 초과 표본의 단계적 회귀 예제 |
+| [HW_regression_202210796.m](HW_regression_202210796.m) | 마력 45 이하의 자동차를 대상으로 단계적 회귀 |
+| [auto-mpg_ex.csv](auto-mpg_ex.csv) | Auto MPG 실습의 입력 데이터 |
+| [coding.m](coding.m) | 로그식 그래프 그리기 |
+| [coding2.m](coding2.m) | 로그식의 부호 변화 위치를 찾는 후속 예제 |
 
 ## 2. 데이터
 
@@ -35,7 +40,7 @@ Auto MPG 데이터의 상관계수를 계산하고 최소제곱법과 단계적 
 
 ## 5. 실행 및 결과 확인
 
-Drive의 `실습/9주차`에서 CSV와 MATLAB 스크립트를 같은 폴더에 둡니다. 과제와 같은 항으로 최소제곱 적합을 다시 계산했을 때, 적합에 사용한 표본에서 MAE 1.8473, MAPE 10.1818%, RMSE 2.5865였습니다.
+CSV와 MATLAB 스크립트를 내려받아 같은 폴더에 둡니다. 과제와 같은 항으로 최소제곱 적합을 다시 계산했을 때, 적합에 사용한 표본에서 MAE 1.8473, MAPE 10.1818%, RMSE 2.5865였습니다.
 
 ## 6. 학습 포인트
 

@@ -22,18 +22,18 @@
 
 ## 3. 주차별 강의와 실습
 
-| 주차 | 주제 | 실습에서 확인할 내용 | 저장소 코드 |
+| 주차 | 주제 | 실습에서 확인할 내용 | 실습 파일 |
 | --- | --- | --- | --- |
-| 02 | [개요와 MATLAB 기초](00-MATLAB/README.md) | 행렬 곱으로 키·몸무게 예측식 계산 | Drive 실습 |
-| 03 | [Iris 데이터와 kNN](01-kNN/README.md) | 거리·다수결, 직접 구현, 분류 영역 | [MATLAB 실습](01-kNN/) |
-| 04 | [군집](02-Clustering/README.md) | 덴드로그램, k-means 중심 갱신, 군집 번호 비교 | Drive 실습 |
-| 05 | [나이브 베이즈](03-NaiveBayes/README.md) | 사전확률과 정규밀도를 이용한 붓꽃 분류 | Drive 실습 |
-| 06 | [결정트리](04-DecisionTree/README.md) | 지니 불순도, 분할 후보, 가지치기 | Drive 실습 |
-| 08 | [분류 성능평가](05-Evaluation/README.md) | 혼동행렬과 정확도·민감도·특이도·정밀도 | [Python 실습](05-Evaluation/202210796_%EC%9E%84%EB%8F%99%ED%98%84.py) |
-| 09 | [상관·회귀분석](06-Regression/README.md) | Auto MPG 상관분석, 최소제곱법, 단계적 선택법 | Drive 실습 |
-| 10 | [랜덤 포레스트와 AdaBoost](07-Ensemble/README.md) | 단일 트리와 랜덤 포레스트 비교, 부스팅의 가중치 조정 | Drive 실습 |
-| 11 | [공분산과 PCA](08-PCA/README.md) | 공분산 행렬 계산, 원래 특징과 주성분 비교 | [공분산 Python 실습](08-PCA/covariance.py) |
-| 12 | [퍼셉트론과 로지스틱 회귀](09-Perceptron/README.md) | 붓꽃 50개 분류, 결정 경계, AND 문제 | [퍼셉트론 Python 실습](09-Perceptron/iris_perceptron.py) |
+| 02 | [개요와 MATLAB 기초](00-MATLAB/README.md) | 행렬 곱으로 키·몸무게 예측식 계산 | [파일 목록](00-MATLAB/README.md#1-실습-내용) |
+| 03 | [Iris 데이터와 kNN](01-kNN/README.md) | 거리·다수결, 직접 구현, 분류 영역 | [파일 목록](01-kNN/README.md#1-실습-내용) |
+| 04 | [군집](02-Clustering/README.md) | 덴드로그램, k-means 중심 갱신, 군집 번호 비교 | [파일 목록](02-Clustering/README.md#1-실습-내용) |
+| 05 | [나이브 베이즈](03-NaiveBayes/README.md) | 사전확률과 정규밀도를 이용한 붓꽃 분류 | [파일 목록](03-NaiveBayes/README.md#1-실습-내용) |
+| 06 | [결정트리](04-DecisionTree/README.md) | 지니 불순도, 분할 후보, 가지치기 | [파일 목록](04-DecisionTree/README.md#1-실습-내용) |
+| 08 | [분류 성능평가](05-Evaluation/README.md) | 혼동행렬과 정확도·민감도·특이도·정밀도 | [파일 목록](05-Evaluation/README.md#1-실습-내용) |
+| 09 | [상관·회귀분석](06-Regression/README.md) | Auto MPG 상관분석, 최소제곱법, 단계적 선택법 | [파일 목록](06-Regression/README.md#1-실습-내용) |
+| 10 | [랜덤 포레스트와 AdaBoost](07-Ensemble/README.md) | 단일 트리와 랜덤 포레스트 비교, 부스팅의 가중치 조정 | [파일 목록](07-Ensemble/README.md#1-실습-내용) |
+| 11 | [공분산과 PCA](08-PCA/README.md) | 공분산 행렬 계산, 원래 특징과 주성분 비교 | [파일 목록](08-PCA/README.md#1-실습-내용) |
+| 12 | [퍼셉트론과 로지스틱 회귀](09-Perceptron/README.md) | 붓꽃 50개 분류, 결정 경계, AND 문제 | [파일 목록](09-Perceptron/README.md#1-실습-내용) |
 
 주차는 Drive의 폴더와 파일명 기준입니다. 예를 들어 성능평가 자료는 Drive에서 8주차이고 PDF 표지에는 7주차로 적혀 있습니다. 폴더 이름 앞의 `00`~`09`는 실습 순번입니다. `00-MATLAB`에서 기초를 다루고 `01-kNN`부터 본 실습이 이어집니다.
 
@@ -41,7 +41,7 @@
 
 | 환경 | 실행할 실습 |
 | --- | --- |
-| MATLAB + Statistics and Machine Learning Toolbox | `01-kNN`의 스크립트. MATLAB에서 각 파일을 열고 실행합니다. |
+| MATLAB + Statistics and Machine Learning Toolbox | 주제별 폴더의 MATLAB 스크립트를 열어 실행합니다. |
 | Python 3 | 성능평가와 퍼셉트론. 별도 패키지 없이 실행합니다. |
 | Python 3 + NumPy | 공분산 계산과 NumPy 검산. |
 
@@ -55,4 +55,4 @@ python 09-Perceptron/iris_perceptron.py
 
 ## 5. 자료 찾는 법
 
-주제별 폴더의 `README.md`는 `01-kNN`의 순서에 맞춰 실습 내용, 데이터, 핵심 원리, 실습 설정 비교, 실행 및 결과 확인, 학습 포인트를 담고 있습니다. 저장소에서 실행할 수 있는 코드는 해당 주제 폴더에서 찾을 수 있습니다. 강의 PDF와 수업에서 받은 원본 실습 파일은 Drive의 `상명대학교 → 인공지능개론 → 강의자료 / 실습`에서 볼 수 있습니다.
+주제별 폴더의 `README.md`는 `01-kNN`의 순서에 맞춰 실습 내용, 데이터, 핵심 원리, 실습 설정 비교, 실행 및 결과 확인, 학습 포인트를 담고 있습니다. 코드·데이터·워크북·HTML·제출본은 주제별 README의 실습 내용에서 열 수 있습니다. 실습 코드와 Drive 원본의 내용이 다른 경우에는 `drive-original/`에 원본을 담았습니다. 강의 PDF는 Drive의 `상명대학교 → 인공지능개론 → 강의자료`에서 볼 수 있습니다.
