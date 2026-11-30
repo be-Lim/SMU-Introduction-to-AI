@@ -1,5 +1,3 @@
-import argparse
-
 import numpy as np
 
 
@@ -85,15 +83,10 @@ def exercise_2():
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="11주차 공분산 실습")
-    parser.add_argument("exercise", type=int, choices=(1, 2), nargs="?")
-    args = parser.parse_args()
-
     np.set_printoptions(precision=4, floatmode="fixed", suppress=True)
 
-    if args.exercise in (None, 1):
-        exercise_1()
-    if args.exercise is None:
-        print()
-    if args.exercise in (None, 2):
-        exercise_2()
+    print("[실습 1]")
+    exercise_1()
+
+    print("\n[실습 2]")
+    exercise_2()
