@@ -57,7 +57,3 @@ python 09-Perceptron/iris_perceptron.py
 python 10-Backpropagation/chain_rule.py
 python 10-Backpropagation/chain_rule_2.py
 ```
-
-## 5. 자료 찾는 법
-
-주제별 폴더의 `README.md`는 `01-kNN`의 순서에 맞춰 실습 내용, 데이터, 핵심 원리, 실습 설정 비교, 실행 및 결과 확인, 학습 포인트를 담고 있습니다. 코드·데이터·워크북·HTML·제출본은 주제별 README의 실습 내용에서 열 수 있습니다. 실습 코드와 Drive 원본의 내용이 다른 경우에는 `drive-original/`에 원본을 담았습니다. 강의 PDF는 Drive의 `상명대학교 → 인공지능개론 → 강의자료`에서 볼 수 있습니다.
