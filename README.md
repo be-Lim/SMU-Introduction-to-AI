@@ -1,6 +1,6 @@
 # 인공지능개론 | Introduction to Artificial Intelligence
 
-상명대학교 **2026학년도 2학기 인공지능개론**의 강의 핵심과 MATLAB·Python 실습을 정리한 저장소입니다. 붓꽃 분류부터 연비 예측, 앙상블, 차원축소, 퍼셉트론까지 주차별로 이론과 실습을 연결합니다.
+상명대학교 **2026학년도 2학기 인공지능개론**의 강의 핵심과 실습을 정리한 저장소입니다. 붓꽃 분류부터 연비 예측, 앙상블, 차원축소, 퍼셉트론과 역전파까지 주차별로 이론과 실습을 연결합니다.
 
 ## 1. 교과목 정보
 
@@ -10,7 +10,7 @@
 | 교과목 | 인공지능개론 (HAIE0015) |
 | 수강 학기 | 2026학년도 2학기 |
 | 학점 및 수업 구성 | 3학점 · 이론 1시간 / 실습 2시간 |
-| 실습 도구 | MATLAB, Python, Excel |
+| 실습 도구 | MATLAB, Python, Excel, 웹 브라우저 |
 | 권장 선수과목 | 선형대수학, 확률 및 통계 |
 | 주교재 | 단단한 머신러닝 · 조우쯔화 저, 김태헌 역, Jpub |
 
@@ -34,16 +34,19 @@
 | 10 | [랜덤 포레스트와 AdaBoost](07-Ensemble/README.md) | 단일 트리와 랜덤 포레스트 비교, 부스팅의 가중치 조정 | [파일 목록](07-Ensemble/README.md#1-실습-내용) |
 | 11 | [공분산과 PCA](08-PCA/README.md) | 공분산 행렬 계산, 원래 특징과 주성분 비교 | [파일 목록](08-PCA/README.md#1-실습-내용) |
 | 12 | [퍼셉트론과 로지스틱 회귀](09-Perceptron/README.md) | 붓꽃 50개 분류, 결정 경계, AND 문제 | [파일 목록](09-Perceptron/README.md#1-실습-내용) |
+| 14 | [연쇄법칙·역전파와 경사하강법](10-Backpropagation/README.md) | 순전파·역전파, 학습률에 따른 수렴과 발산, 다중 선형회귀 계산 | [파일 목록](10-Backpropagation/README.md#1-실습-내용) |
 
-주차는 Drive의 폴더와 파일명 기준입니다. 예를 들어 성능평가 자료는 Drive에서 8주차이고 PDF 표지에는 7주차로 적혀 있습니다. 폴더 이름 앞의 `00`~`09`는 실습 순번입니다. `00-MATLAB`에서 기초를 다루고 `01-kNN`부터 본 실습이 이어집니다.
+주차는 Drive의 폴더와 파일명 기준입니다. 성능평가 자료는 Drive에서 8주차이고 PDF 표지에는 7주차로 적혀 있습니다. 역전파 Part 2 자료는 파일명에 14주차, PDF 표지에 13주차로 적혀 있습니다. 폴더 이름 앞의 `00`~`10`은 실습 순번입니다. `00-MATLAB`에서 기초를 다루고 `01-kNN`부터 본 실습이 이어집니다.
 
 ## 4. 실행 환경 및 방법
 
 | 환경 | 실행할 실습 |
 | --- | --- |
 | MATLAB + Statistics and Machine Learning Toolbox | 주제별 폴더의 MATLAB 스크립트를 열어 실행합니다. |
-| Python 3 | 성능평가와 퍼셉트론. 별도 패키지 없이 실행합니다. |
+| Python 3 | 성능평가, 퍼셉트론, 연쇄법칙 실습. 별도 패키지 없이 실행합니다. |
 | Python 3 + NumPy | 공분산 계산과 NumPy 검산. |
+| Excel | 워크북의 예측식, 오차, 가중치 갱신을 확인합니다. |
+| 웹 브라우저 | HTML을 내려받아 결정 경계와 학습률 시각화를 실행합니다. |
 
 저장소 루트에서 다음 명령으로 Python 실습을 실행합니다.
 
@@ -51,6 +54,8 @@
 python "05-Evaluation/202210796_임동현.py"
 python 08-PCA/covariance.py
 python 09-Perceptron/iris_perceptron.py
+python 10-Backpropagation/chain_rule.py
+python 10-Backpropagation/chain_rule_2.py
 ```
 
 ## 5. 자료 찾는 법
